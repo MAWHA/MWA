@@ -4,11 +4,9 @@
             "entry_dispath_one",
             "dispath_resources",
             "entry_back",
-            "entry_convened"
-        ],
-        "interrupt": [
-            "Exception-handling-remind",
-            "Exception-handling-nurturance-one"
+            "entry_convened",
+            "[JumpBack]Exception-handling-remind",
+            "[JumpBack]Exception-handling-nurturance-one"
         ]
     },
     "entry_dispath_one": {
@@ -21,11 +19,9 @@
             "click_space",
             "donshe",
             "weapons",
-            "entry_two"
-        ],
-        "interrupt": [
-            "Exception-handling-remind",
-            "Exception-handling-nurturance-one"
+            "entry_two",
+            "[JumpBack]Exception-handling-remind",
+            "[JumpBack]Exception-handling-nurturance-one"
         ]
     },
     "dispath_resources": {

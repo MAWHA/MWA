@@ -5,11 +5,9 @@
             "libao",
             "richang",
             "donggu",
-            "Quit"
-        ],
-        "interrupt": [
-            "Exception-handling-remind",
-            "Exception-handling-nurturance-one"
+            "Quit",
+            "[JumpBack]Exception-handling-remind",
+            "[JumpBack]Exception-handling-nurturance-one"
         ]
     },
     "shangting": {

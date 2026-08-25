@@ -1,25 +1,30 @@
 {
     "Mail": {
         "next": [
-            "EnterMail"
-        ],
-        "interrupt": [
-            "Exception-handling-remind",
-            "Exception-handling-nurturance-one"
+            "EnterMail",
+            "[JumpBack]Exception-handling-remind",
+            "[JumpBack]Exception-handling-nurturance-one"
         ]
     },
     "EnterMail": {
-        "recognition": "TemplateMatch",
-        "template": "Mainpage/mail.png",
-        "action": "Click",
-        "next": [
-            "ReceiveMail",
-            "Quit"
-        ],
-        "interrupt": [
-            "Exception-handling-remind",
-            "Exception-handling-nurturance-one"
-        ]
+      "recognition": {
+        "type": "TemplateMatch",
+        "param": {
+          "template": [
+            "Mainpage/mail.png",
+            "Mainpage/mail2.png"
+          ]
+        }
+      },
+      "action": {
+        "type": "Click"
+      },
+      "next": [
+        "ReceiveMail",
+        "Quit",
+        "[JumpBack]Exception-handling-remind",
+        "[JumpBack]Exception-handling-nurturance-one"
+      ]
     },
     "ReceiveMail": {
         "recognition": "OCR",

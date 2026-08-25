@@ -27,7 +27,7 @@
         ],
         "action": "Click",
         "post_delay": 2000,
-        "next": "choose-difficulty"
+        "next": ["choose-difficulty"]
     },
     "nightmare": {
         "recognition": "OCR",
@@ -36,7 +36,7 @@
         ],
         "action": "Click",
         "post_delay": 2000,
-        "next": "choose-role"
+        "next": ["choose-role"]
     },
     "firechild": {
         "recognition": "OCR",
@@ -45,7 +45,7 @@
         ],
         "action": "Click",
         "post_delay": 2000,
-        "next": "choose-role"
+        "next": ["choose-role"]
     },
     "choose-role": {
         "pre_wait_freezes": 500,
@@ -89,10 +89,9 @@
         "expected": "确定",
         "action": "Click",
         "next": [
-            "find-shangyang"
-        ],
-        "interrupt": [
-            "swipe-page"
+            "find-shangyang_by_pic",
+            "find-shangyang",
+            "[JumpBack]swipe-page"
         ]
     },
     "swipe-page": {
@@ -111,6 +110,14 @@
         ],
         "duration": 1000,
         "post_delay": 500
+    },
+    "find-shangyang_by_pic":{
+        "recognition": "TemplateMatch",
+        "template": "Research2/filter.png",
+        "action": "Click",
+        "next":[
+            "change_tag"
+        ]
     },
     "find-shangyang": {
         "recognition": "OCR",
@@ -164,7 +171,7 @@
             1,
             1
         ],
-        "next": "choose-role-2"
+        "next": ["choose-role-2"]
     },
     "choose-role-2": {
         "action": "Click",
@@ -174,7 +181,7 @@
             1,
             1
         ],
-        "next": "choose-role-3"
+        "next": ["choose-role-3"]
     },
     "choose-role-3": {
         "action": "Click",
@@ -184,7 +191,7 @@
             1,
             1
         ],
-        "next": "ensure-1"
+        "next": ["ensure-1"]
     },
     "ensure-1": {
         "recognition": "TemplateMatch",

@@ -1,0 +1,331 @@
+{
+    "weekly_to_do": {
+        "anchor": "X",
+        "next": [
+            "Enter_bwyx",
+            "weekly_back"
+        ]
+    },
+    "weekly_back":{
+        "next":[
+            "[JumpBack]Back",
+            "[JumpBack]BackHome",
+            "[Anchor]X"
+        ]
+    },
+    "Enter_bwyx":{
+        "pre_wait_freezes": 500,
+        "recognition": "TemplateMatch",
+        "template": "Research/01.png",
+        "action": "Click",
+        "post_delay": 3000,
+        "next": [
+            "weekly_reward",
+            "Select_theme2"
+        ]
+    },
+    "weekly_reward":{
+        "pre_wait_freezes": 500,
+        "recognition": "TemplateMatch",
+        "template": "research and lenrning gold and silver/points.png",
+        "action": "Click",
+        "post_delay": 3000,
+        "next": [
+            "Select_theme2"
+        ]
+    },
+    "Select_theme2":{
+        "pre_wait_freezes": 500,
+        "recognition": "OCR",
+        "expected": "金银纪行",
+        "action": "Click",
+        "post_delay": 3000,
+        "next": [
+            "Enter_theme2"
+        ]
+    },
+    "Enter_theme2":{
+        "pre_wait_freezes": 500,
+        "recognition": "OCR",
+        "expected": "进入主题",
+        "action": "Click",
+        "post_delay": 3000,
+        "next": [
+            "research_start"
+        ]
+    },
+    "research_start":{
+        "pre_wait_freezes": 500,
+        "recognition": "OCR",
+        "expected": "研学启程",
+        "action": "Click",
+        "post_delay": 3000,
+        "next": [
+            "select_boss"
+        ]
+    },
+    "select_boss":{
+        "pre_wait_freezes": 500,
+        "recognition": "OCR",
+        "expected": "火婴",
+        "action": "Click",
+        "post_delay": 3000,
+        "next": [
+            "select_lv"
+        ]
+    },
+    "select_lv":{
+        "pre_wait_freezes": 500,
+        "recognition": "OCR",
+        "expected": "普通",
+        "action": "Click",
+        "post_delay": 3000,
+        "next": [
+            "select_role"
+        ]
+    },
+    "select_role":{
+        "pre_wait_freezes": 500,
+        "recognition": "TemplateMatch",
+        "template": "Research2/choose_role.png",
+        "action": "Click",
+        "post_delay": 3000,
+        "next": [
+            "select_xiaohai"
+        ]
+    },
+    "select_xiaohai":{
+        "pre_wait_freezes": 500,
+        "recognition": "OCR",
+        "expected": "小孩",
+        "action": "Click",
+        "post_delay": 3000,
+        "next": [
+            "ensure_role"
+        ]
+    },
+    "ensure_role":{
+        "pre_wait_freezes": 500,
+        "recognition": "TemplateMatch",
+        "template": "Research2/ensure_1.png",
+        "action": "Click",
+        "post_delay": 3000,
+        "next": [
+            "select_strategy"
+        ]
+    },
+    "select_strategy":{
+        "pre_wait_freezes": 500,
+        "recognition": "OCR",
+        "expected": "辅助",
+        "action": "Click",
+        "post_delay": 3000,
+        "next": [
+            "ensure_strategy"
+        ]
+    },
+    "ensure_strategy":{
+        "pre_wait_freezes": 500,
+        "recognition": "OCR",
+        "expected": "进入研学",
+        "action": "Click",
+        "post_delay": 3000,
+        "next": [
+            "node"
+        ]
+    },
+    
+    "node":{
+        "anchor": "Y",
+        "recognition": "TemplateMatch",
+        "template": "Research2/scj.png",
+        "threshold": 0.89,
+        "next":[
+            "node1",
+            "node2",
+            "node3",
+            "node4",
+            "node5",
+            "[JumpBack]qianjin"
+        ]
+    },
+    "qianjin":{
+        "action":"swipe",
+        "begin":[820,260,42,43],
+        "end":[560,270,42,43],
+        "duration":1000,
+        "end_hold":500,
+        "post_delay": 7000
+    },
+    "node1":{
+        "pre_wait_freezes": 500,
+        "recognition": "TemplateMatch",
+        "threshold": 0.89,
+        "template": "Research2/node1.png",
+        "action": "Click",
+        "post_delay": 3000,
+        "next": [
+            "arest"
+        ]
+    },
+    "arest":{
+        "pre_wait_freezes": 500,
+        "recognition": "TemplateMatch",
+        "template": "Research2/arest.png",
+        "action": "Click",
+        "post_delay": 3000,
+        "next": [
+            "qren"
+        ]
+    },
+    "qren":{
+        "pre_wait_freezes": 500,
+        "recognition": "TemplateMatch",
+        "template": "Research2/qren.png",
+        "action": "Click",
+        "post_delay": 3000,
+        "next": [
+            "get_strategy",
+            "node"
+        ]
+    },
+    "node2":{
+        "pre_wait_freezes": 500,
+        "recognition": "TemplateMatch",
+        "threshold": 0.89,
+        "template": "Research2/node2.png",
+        "action": "Click",
+        "post_delay": 3000,
+        "next": [
+            "theme_fight"
+        ]
+    },
+    "theme_fight":{
+        "pre_wait_freezes": 500,
+        "recognition": "TemplateMatch",
+        "template": "Research2/zhandou.png",
+        "action": "Click",
+        "post_delay": 3000,
+        "next": [
+            "start_fight"
+        ]
+    },
+    "start_fight":{
+        "pre_wait_freezes": 500,
+        "recognition": "TemplateMatch",
+        "template": "Research2/kaishi.png",
+        "action": "Click",
+        "post_delay": 3000,
+        "next": [
+            "ok"
+        ]
+    },
+    "ok":{
+        "pre_wait_freezes": 500,
+        "recognition": "TemplateMatch",
+        "template": "Research2/ok.png",
+        "action": "Click",
+        "post_delay": 3000,
+        "next": [
+            "start_fight_again",
+            "node"
+        ]
+    },
+    "start_fight_again":{
+        "pre_wait_freezes": 500,
+        "recognition": "TemplateMatch",
+        "template": "Research2/kaishizhan.png",
+        "action": "Click",
+        "post_delay": 3000,
+        "next": [
+            "end_fight",
+            "[JumpBack]time_sleep"
+        ]
+    },
+    "end_fight":{
+        "pre_wait_freezes": 500,
+        "recognition": "TemplateMatch",
+        "template": "Research2/quedin.png",
+        "action": "Click",
+        "post_delay": 3000,
+        "next": [
+            "get_strategy",
+            "weekend"
+        ]
+    },
+    "get_strategy":{
+        "pre_wait_freezes": 500,
+        "recognition": "OCR",
+        "expected": "奇策",
+        "action": "Click",
+        "target":[242,178,176,354],
+        "post_delay": 3000,
+        "next": [
+            "qren"
+        ]
+    },
+    "node3":{
+        "pre_wait_freezes": 500,
+        "recognition": "TemplateMatch",
+        "threshold": 0.89,
+        "template": "Research2/node3.png",
+        "action": "Click",
+        "post_delay": 3000,
+        "next": [
+            "theme_fight"
+        ]
+    },
+    "node4":{
+        "pre_wait_freezes": 500,
+        "recognition": "TemplateMatch",
+        "threshold": 0.89,
+        "template": "Research2/node4.png",
+        "action": "Click",
+        "post_delay": 3000,
+        "next": [
+            "exchange"
+        ]
+    },
+    "exchange":{
+        "pre_wait_freezes": 500,
+        "recognition": "TemplateMatch",
+        "template": "Research2/jiaohuan.png",
+        "action": "Click",
+        "post_delay": 3000,
+        "next": [
+            "giveup"
+        ]
+    },
+    "giveup":{
+        "pre_wait_freezes": 500,
+        "recognition": "TemplateMatch",
+        "template": "Research2/fangqi.png",
+        "action": "Click",
+        "post_delay": 3000,
+        "next": [
+            "ok"
+        ]
+    },
+    "node5":{
+        "pre_wait_freezes": 500,
+        "recognition": "TemplateMatch",
+        "threshold": 0.89,
+        "template": "Research2/node5.png",
+        "action": "Click",
+        "post_delay": 3000,
+        "next": [
+            "theme_fight"
+        ]
+    },
+    "weekend":{
+        "pre_wait_freezes": 500,
+        "recognition": "TemplateMatch",
+        "template": "Research2/end.png",
+        "action": "Click",
+        "post_delay": 3000,
+        "next": [
+            "tohome"
+        ]
+    }
+
+}

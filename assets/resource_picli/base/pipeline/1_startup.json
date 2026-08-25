@@ -20,11 +20,9 @@
             "start-healthy",
             "start-serve",
             "start-update",
-            "start-announcement"
-        ],
-        "interrupt": [
-            "Exception-handling-remind",
-            "Exception-handling-nurturance-one"
+            "start-announcement",
+            "[JumpBack]Exception-handling-remind",
+            "[JumpBack]Exception-handling-nurturance-one"
         ]
     },
     "StopApp": {
@@ -153,11 +151,9 @@
             "start-attendance",
             "start-accessing",
             "start-GetResource",
-            "start-convened"
-        ],
-        "interrupt": [
-            "Exception-handling-remind",
-            "Exception-handling-nurturance-one"
+            "start-convened",
+            "[JumpBack]Exception-handling-remind",
+            "[JumpBack]Exception-handling-nurturance-one"
         ]
     },
     "start-handling-remind": {

@@ -1,0 +1,55 @@
+{
+    "activity_fit": {
+        "next": [
+            "Enter_activity",
+            "[JumpBack]tohome"
+        ]
+    },
+    "Enter_activity":{
+        "recognition": "TemplateMatch",
+        "template": "activity/jycs.png",
+        "action": "Click",
+        "post_delay": 7000,
+        "next": [
+            "select_gate",
+            "To_Fight"
+        ]
+    },
+    "To_Fight":{
+        "recognition": "TemplateMatch",
+        "template": "activity/cmwl.png",
+        "action": "Click",
+        "post_delay": 7000,
+        "next": [
+            "select_gate"
+        ]
+    },
+    "select_gate":{
+        "recognition": "TemplateMatch",
+        "template": "activity/fx09.png",
+        "action": "Click",
+        "post_delay": 7000,
+        "next": [
+            "sutong"
+        ]
+    },
+    "sutong":{
+        "recognition": "OCR",
+        "expected": "速通",
+        "action": "Click",
+        "post_delay": 7000,
+        "next": [
+            "allin",
+            "X"
+        ]
+    },
+    "X":{
+        "recognition": "TemplateMatch",
+        "template": "activity/X.png",
+        "action": "Click",
+        "post_delay": 7000,
+        "next": [
+            "tohome"
+        ]
+    }
+}

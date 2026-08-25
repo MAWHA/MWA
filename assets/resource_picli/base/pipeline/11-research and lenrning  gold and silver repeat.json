@@ -6,7 +6,7 @@
         ],
         "action": "Click",
         "post_delay": 2000,
-        "next": "choose-difficulty"
+        "next": ["choose-difficulty"]
     },
     "choose-difficulty": {
         "action": "Click",
@@ -39,7 +39,7 @@
             1
         ],
         "post_delay": 1000,
-        "next": "rlgr-choose-role-2"
+        "next": ["rlgr-choose-role-2"]
     },
     "rlgr-choose-role-2": {
         "action": "Click",
@@ -50,7 +50,7 @@
             1
         ],
         "post_delay": 1000,
-        "next": "rlgr-choose-role-3"
+        "next": ["rlgr-choose-role-3"]
     },
     "rlgr-choose-role-3": {
         "action": "Click",
@@ -61,7 +61,7 @@
             1
         ],
         "post_delay": 1000,
-        "next": "rlgr-choose-role-4"
+        "next": ["rlgr-choose-role-4"]
     },
     "rlgr-choose-role-4": {
         "action": "Click",
@@ -190,7 +190,7 @@
     "rlgr-not-full": {
         "pre_delay": 500,
         "recognition": "TemplateMatch",
-        "template": "Research2\\ensure_2.png",
+        "template": "Research2/ensure_2.png",
         "roi": [
             686,
             396,
@@ -206,7 +206,7 @@
     },
     "rlgr-auto": {
         "recognition": "TemplateMatch",
-        "template": "Research2\\auto.png",
+        "template": "Research2/auto.png",
         "roi": [
             1196,
             123,
@@ -222,7 +222,7 @@
     },
     "rlgr-fight-begin-2": {
         "recognition": "TemplateMatch",
-        "template": "Research2//begin_fight.png",
+        "template": "Research2/begin_fight.png",
         "action": "Click",
         "next": [
             "rlgr-sure-fightwait",
@@ -231,16 +231,14 @@
     },
     "rlgr-sure-fightwait": {
         "next": [
-            "rlgr-sure-fightwait-1"
-        ],
-        "interrupt": [
-            "rlgr-auto-fightwait"
+            "rlgr-sure-fightwait-1",
+            "[JumpBack]rlgr-auto-fightwait"
         ]
     },
     "rlgr-auto-fightwait": {
         "pre_delay": 10000,
         "recognition": "TemplateMatch",
-        "template": "research and lenrning gold and silver\\stop.png",
+        "template": "research and lenrning gold and silver/stop.png",
         "action": "DoNothing"
     },
     "rlgr-sure-fightwait-1": {
@@ -262,7 +260,7 @@
     },
     "rlgr-buff-recognition-afterfight": {
         "recognition": "TemplateMatch",
-        "template": "research and lenrning gold and silver\\new-buff.png",
+        "template": "research and lenrning gold and silver/new-buff.png",
         "pre_wait_freezes": 300,
         "next": [
             "rlgr-buff-afterfight-click-mid"

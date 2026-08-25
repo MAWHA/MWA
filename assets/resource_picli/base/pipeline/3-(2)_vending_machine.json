@@ -5,11 +5,9 @@
             "vending_machine_reward",
             "entry_dispath_two",
             "vending_home",
-            "entry_back"
-        ],
-        "interrupt": [
-            "Exception-handling-remind",
-            "Exception-handling-nurturance-one"
+            "entry_back",
+            "[JumpBack]Exception-handling-remind",
+            "[JumpBack]Exception-handling-nurturance-one"
         ]
     },
     "entry_dispath_two": {
@@ -42,7 +40,7 @@
     },
     "vending_home": {
         "recognition": "TemplateMatch",
-        "template": "Startup\\10.png",
+        "template": "Startup/10.png",
         "action": "Click",
         "post_delay": 5000,
         "next": [

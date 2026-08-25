@@ -1,0 +1,40 @@
+{
+    "xinghui": {
+        "next": [
+            "Enterxinghui",
+            "[JumpBack]tohome"
+        ]    
+    },
+    "Enterxinghui": {
+        "recognition": "TemplateMatch",
+        "template": "Mainpage/hanghui.png",
+        "action": "Click",
+        "post_delay": 3000,
+        "next": [
+            "recieve_xinhui_daily",
+            "recieved_xinhui_daily"
+        ]
+    },
+    "recieve_xinhui_daily":{
+        "recognition": "OCR",
+        "expected": "获得物资",
+        "action": "Click",
+        "post_delay": 3000,
+        "next":[
+            "Quit"
+        ]
+    },
+    "recieved_xinhui_daily":{
+        "recognition": "TemplateMatch",
+        "template": "xinghui/xinhuidm.png",
+        "post_delay": 3000,
+        "next":[
+            "Quit"
+        ]
+    }
+
+
+
+
+
+}

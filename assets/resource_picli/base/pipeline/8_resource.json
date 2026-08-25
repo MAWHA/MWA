@@ -5,11 +5,9 @@
             "resource_two",
             "resource_three",
             "resource_four",
-            "resource_five"
-        ],
-        "interrupt": [
-            "Exception-handling-remind",
-            "Exception-handling-nurturance-one"
+            "resource_five",
+            "[JumpBack]Exception-handling-remind",
+            "[JumpBack]Exception-handling-nurturance-one"
         ]
     },
     "resource_one": {
@@ -17,11 +15,9 @@
             "execute_one",
             "come_ancient",
             "big_map_one",
-            "ancient"
-        ],
-        "interrupt": [
-            "Exception-handling-remind",
-            "Exception-handling-nurturance-one"
+            "ancient",
+            "[JumpBack]Exception-handling-remind",
+            "[JumpBack]Exception-handling-nurturance-one"
         ]
     },
     "execute_one": {
@@ -32,11 +28,9 @@
         "next": [
             "come_ancient",
             "big_map_one",
-            "ancient"
-        ],
-        "interrupt": [
-            "Exception-handling-remind",
-            "Exception-handling-nurturance-one"
+            "ancient",
+            "[JumpBack]Exception-handling-remind",
+            "[JumpBack]Exception-handling-nurturance-one"
         ]
     },
     "come_ancient": {
@@ -143,11 +137,9 @@
             "execute_two",
             "Biandu",
             "big_map_two",
-            "both"
-        ],
-        "interrupt": [
-            "Exception-handling-remind",
-            "Exception-handling-nurturance-one"
+            "both",
+            "[JumpBack]Exception-handling-remind",
+            "[JumpBack]Exception-handling-nurturance-one"
         ]
     },
     "execute_two": {
@@ -158,11 +150,9 @@
         "next": [
             "Biandu",
             "big_map_two",
-            "both"
-        ],
-        "interrupt": [
-            "Exception-handling-remind",
-            "Exception-handling-nurturance-one"
+            "both",
+            "[JumpBack]Exception-handling-remind",
+            "[JumpBack]Exception-handling-nurturance-one"
         ]
     },
     "Biandu": {
@@ -234,11 +224,9 @@
             "execute_three",
             "deut_sea",
             "big_map_three",
-            "sea"
-        ],
-        "interrupt": [
-            "Exception-handling-remind",
-            "Exception-handling-nurturance-one"
+            "sea",
+            "[JumpBack]Exception-handling-remind",
+            "[JumpBack]Exception-handling-nurturance-one"
         ]
     },
     "execute_three": {
@@ -249,11 +237,9 @@
         "next": [
             "deut_sea",
             "big_map_three",
-            "sea"
-        ],
-        "interrupt": [
-            "Exception-handling-remind",
-            "Exception-handling-nurturance-one"
+            "sea",
+            "[JumpBack]Exception-handling-remind",
+            "[JumpBack]Exception-handling-nurturance-one"
         ]
     },
     "deut_sea": {
@@ -345,11 +331,9 @@
             "execute_four",
             "cantonese_prefecture",
             "big_map_four",
-            "cantonese"
-        ],
-        "interrupt": [
-            "Exception-handling-remind",
-            "Exception-handling-nurturance-one"
+            "cantonese",
+            "[JumpBack]Exception-handling-remind",
+            "[JumpBack]Exception-handling-nurturance-one"
         ]
     },
     "execute_four": {
@@ -360,11 +344,9 @@
         "next": [
             "cantonese_prefecture",
             "big_map_four",
-            "cantonese"
-        ],
-        "interrupt": [
-            "Exception-handling-remind",
-            "Exception-handling-nurturance-one"
+            "cantonese",
+            "[JumpBack]Exception-handling-remind",
+            "[JumpBack]Exception-handling-nurturance-one"
         ]
     },
     "cantonese_prefecture": {
@@ -435,11 +417,9 @@
             "execute_five",
             "often_quiet",
             "big_map_five",
-            "often"
-        ],
-        "interrupt": [
-            "Exception-handling-remind",
-            "Exception-handling-nurturance-one"
+            "often",
+            "[JumpBack]Exception-handling-remind",
+            "[JumpBack]Exception-handling-nurturance-one"
         ]
     },
     "execute_five": {
@@ -450,11 +430,9 @@
         "next": [
             "often_quiet",
             "big_map_five",
-            "often"
-        ],
-        "interrupt": [
-            "Exception-handling-remind",
-            "Exception-handling-nurturance-one"
+            "often",
+            "[JumpBack]Exception-handling-remind",
+            "[JumpBack]Exception-handling-nurturance-one"
         ]
     },
     "often_quiet": {
