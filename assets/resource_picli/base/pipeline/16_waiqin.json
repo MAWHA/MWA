@@ -4,7 +4,6 @@
             "EnterTraining2",
             "[JumpBack]tohome"
         ]
-
     },
     "EnterTraining2": {
         "recognition": "TemplateMatch",
@@ -74,31 +73,58 @@
     "BackHome": {
         "recognition": "TemplateMatch",
         "template": "Startup/10.png",
-        "roi":[
-            0,0,295,80
+        "roi": [
+            0,
+            0,
+            295,
+            80
         ],
         "action": "Click",
         "post_delay": 3000
     },
-    "Back":{
+    "Back": {
         "recognition": "TemplateMatch",
         "template": "Company/return.png",
-        "roi":[
-            0,0,295,80
+        "roi": [
+            0,
+            0,
+            295,
+            80
         ],
         "action": "Click",
         "post_delay": 3000
     },
-    "tohome":{
-        "next":[
+    "gou": {
+        "recognition": "TemplateMatch",
+        "template": "Research2/ok.png",
+        "action": "Click",
+        "post_delay": 3000
+    },
+    "jiesuan": {
+        "recognition": "TemplateMatch",
+        "template": "activity/wanchen.png",
+        "action": "Click",
+        "post_delay": 3000
+    },
+    "retry": {
+        "recognition": "OCR",
+        "expected": "重试",
+        "action": "Click",
+        "post_delay": 3000
+    },
+    "tohome": {
+        "next": [
             "[JumpBack]Back",
             "[JumpBack]BackHome",
+            "[JumpBack]gou",
+            "[JumpBack]jiesuan",
+            "[JumpBack]retry",
             "athome"
         ]
     },
-    "athome":{
+    "athome": {
         "recognition": "And",
-        "all_of":[
+        "all_of": [
             {
                 "recognition": "OCR",
                 "expected": "游历"
@@ -116,6 +142,5 @@
                 "expected": "任务"
             }
         ]
-        
     }
 }

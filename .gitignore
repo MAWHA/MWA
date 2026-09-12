@@ -454,3 +454,7 @@ debug
 # MWA
 MWA
 .nicegui
+
+# ai
+.agents
+.codex
