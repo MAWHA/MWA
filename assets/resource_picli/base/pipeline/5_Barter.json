@@ -6,11 +6,9 @@
             "random_two",
             "random_three",
             "random_four",
-            "Quit"
-        ],
-        "interrupt": [
-            "Exception-handling-remind",
-            "Exception-handling-nurturance-one"
+            "Quit",
+            "[JumpBack]Exception-handling-remind",
+            "[JumpBack]Exception-handling-nurturance-one"
         ]
     },
     "Barter": {

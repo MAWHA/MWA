@@ -4,11 +4,9 @@
             "museum",
             "research_home",
             "research_return",
-            "research_quit"
-        ],
-        "interrupt": [
-            "Exception-handling-remind",
-            "Exception-handling-nurturance-one"
+            "research_quit",
+            "[JumpBack]Exception-handling-remind",
+            "[JumpBack]Exception-handling-nurturance-one"
         ]
     },
     "research_quit": {
@@ -26,11 +24,9 @@
             "research_home",
             "research_return",
             "research_quit",
-            "museum"
-        ],
-        "interrupt": [
-            "Exception-handling-remind",
-            "Exception-handling-nurturance-one"
+            "museum",
+            "[JumpBack]Exception-handling-remind",
+            "[JumpBack]Exception-handling-nurturance-one"
         ]
     },
     "research_return": {
@@ -47,11 +43,9 @@
         "next": [
             "research_home",
             "research_return",
-            "museum"
-        ],
-        "interrupt": [
-            "Exception-handling-remind",
-            "Exception-handling-nurturance-one"
+            "museum",
+            "[JumpBack]Exception-handling-remind",
+            "[JumpBack]Exception-handling-nurturance-one"
         ]
     },
     "research_home": {
@@ -66,11 +60,9 @@
         ],
         "post_delay": 1000,
         "next": [
-            "museum"
-        ],
-        "interrupt": [
-            "Exception-handling-remind",
-            "Exception-handling-nurturance-one"
+            "museum",
+            "[JumpBack]Exception-handling-remind",
+            "[JumpBack]Exception-handling-nurturance-one"
         ]
     },
     "museum": {
@@ -88,11 +80,9 @@
         "next": [
             "Research-week",
             "choose_theme",
-            "museum"
-        ],
-        "interrupt": [
-            "Exception-handling-remind",
-            "Exception-handling-nurturance-one"
+            "museum",
+            "[JumpBack]Exception-handling-remind",
+            "[JumpBack]Exception-handling-nurturance-one"
         ]
     },
     "Research-week": {

@@ -2,11 +2,9 @@
     "activity_attendance": {
         "next": [
             "activity",
-            "attendance"
-        ],
-        "interrupt": [
-            "Exception-handling-remind",
-            "Exception-handling-nurturance-one"
+            "attendance",
+            "[JumpBack]Exception-handling-remind",
+            "[JumpBack]Exception-handling-nurturance-one"
         ]
     },
     "activity": {

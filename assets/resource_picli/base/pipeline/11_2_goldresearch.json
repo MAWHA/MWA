@@ -12,12 +12,8 @@
         ],
         "next": [
             "choose_boss",
-            "sub_choose_boss",
             "action_1"
         ]
-    },
-    "sub_choose_boss": {
-        "is_sub": true
     },
     "choose_boss": {
         "pre_wait_freezes": 500,
@@ -78,11 +74,10 @@
         "action": "Click",
         "next": [
             "find_shangyang",
-            "swipe_page"
+            "[JumpBack]swipe_page"
         ]
     },
     "swipe_page": {
-        "is_sub": true,
         "action": "Swipe",
         "begin": [
             780,
@@ -151,7 +146,9 @@
             1,
             1
         ],
-        "next": "choose_role_2"
+        "next": [
+            "choose_role_2"
+        ]
     },
     "choose_role_2": {
         "action": "Click",
@@ -161,7 +158,9 @@
             1,
             1
         ],
-        "next": "choose_role_3"
+        "next": [
+            "choose_role_3"
+        ]
     },
     "choose_role_3": {
         "action": "Click",
@@ -171,7 +170,9 @@
             1,
             1
         ],
-        "next": "ensure_1"
+        "next": [
+            "ensure_1"
+        ]
     },
     "ensure_1": {
         "recognition": "TemplateMatch",
@@ -201,12 +202,11 @@
         "action": "Click",
         "post_delay": 2000,
         "next": [
-            "loading_wait",
+            "[JumpBack]loading_wait",
             "action_1"
         ]
     },
     "loading_wait": {
-        "is_sub": true,
         "recognition": "TemplateMatch",
         "template": "Research2/start_point.png",
         "inverse": true
@@ -220,7 +220,7 @@
         "post_wait_freezes": 500,
         "action": "Click",
         "next": [
-            "ensure_2",
+            "[JumpBack]ensure_2",
             "action_2"
         ]
     },
@@ -232,7 +232,7 @@
         "action": "Click",
         "post_wait_freezes": 500,
         "next": [
-            "ensure_2",
+            "[JumpBack]ensure_2",
             "action_3"
         ]
     },
@@ -244,7 +244,7 @@
         "action": "Click",
         "post_wait_freezes": 500,
         "next": [
-            "fight",
+            "[JumpBack]fight",
             "swipe_map"
         ]
     },
@@ -292,7 +292,7 @@
         "action": "Click",
         "post_wait_freezes": 500,
         "next": [
-            "ensure_2",
+            "[JumpBack]ensure_2",
             "action_5"
         ]
     },
@@ -304,19 +304,19 @@
         "action": "Click",
         "post_wait_freezes": 500,
         "next": [
-            "fight",
+            "[JumpBack]fight",
             "action_6"
         ]
     },
     "action_6": {
         "recognition": "TemplateMatch",
-        "template": "Research2\\fight_2.png",
+        "template": "Research2/fight_2.png",
         "green_mask": true,
         "action": "Click",
         "index": 0,
         "post_wait_freezes": 500,
         "next": [
-            "fight",
+            "[JumpBack]fight",
             "swipe_map_2"
         ]
     },
@@ -338,7 +338,7 @@
     },
     "enter_research_2": {
         "recognition": "TemplateMatch",
-        "template": "Research2\\continue.png",
+        "template": "Research2/continue.png",
         "roi": [
             891,
             611,
@@ -352,37 +352,35 @@
     },
     "action_7": {
         "recognition": "TemplateMatch",
-        "template": "Research2\\add_people.png",
+        "template": "Research2/add_people.png",
         "green_mask": true,
         "action": "Click",
         "index": 0,
         "post_wait_freezes": 500,
         "next": [
-            "import_1",
+            "[JumpBack]import_1",
             "action_8"
         ]
     },
     "action_8": {
         "recognition": "TemplateMatch",
-        "template": "Research2\\fight.png",
+        "template": "Research2/fight.png",
         "green_mask": true,
         "action": "Click",
         "index": 1,
         "post_wait_freezes": 500,
         "next": [
-            "fight",
+            "[JumpBack]fight",
             "action_9"
         ]
     },
     "action_9": {
         "recognition": "TemplateMatch",
-        "template": "Research2\\fight_2.png",
-        "green_mask": true,
+        "template": "Research2/fight_2.png",
         "action": "Click",
-        "index": 1,
         "post_wait_freezes": 500,
         "next": [
-            "fight",
+            "[JumpBack]fight",
             "swipe_map_3"
         ]
     },
@@ -406,21 +404,21 @@
     },
     "action_10": {
         "recognition": "TemplateMatch",
-        "template": "Research2\\add_people.png",
+        "template": "Research2/add_people.png",
         "green_mask": true,
         "action": "Click",
         "index": 0,
         "post_wait_freezes": 500,
         "next": [
-            "import_1",
+            "[JumpBack]import_1",
             "action_11"
         ]
     },
     "action_11": {
         "recognition": "TemplateMatch",
         "template": [
-            "Research2\\rest.png",
-            "Research2\\rest2.png"
+            "Research2/rest.png",
+            "Research2/rest2.png"
         ],
         "green_mask": true,
         "order_by": "Vertical",
@@ -428,24 +426,23 @@
         "post_wait_freezes": 500,
         "action": "Click",
         "next": [
-            "ensure_2",
+            "[JumpBack]ensure_2",
             "action_12"
         ]
     },
     "action_12": {
         "recognition": "TemplateMatch",
-        "template": "Research2\\boss.png",
+        "template": "Research2/boss.png",
         "green_mask": true,
         "action": "Click",
         "post_wait_freezes": 500,
         "next": [
-            "fight",
+            "[JumpBack]fight",
             "finish_research"
         ]
     },
     "ensure_2": {
         "pre_wait_freezes": 700,
-        "is_sub": true,
         "recognition": "OCR",
         "expected": "休息",
         "roi": [
@@ -457,7 +454,7 @@
         "action": "Click",
         "next": [
             "ensure_3",
-            "ensure_2"
+            "[JumpBack]ensure_2"
         ]
     },
     "ensure_3": {
@@ -473,7 +470,6 @@
         "action": "Click"
     },
     "fight": {
-        "is_sub": true,
         "recognition": "OCR",
         "expected": "战斗",
         "roi": [
@@ -502,13 +498,13 @@
             "not_full",
             "auto",
             "fight_begin2",
-            "time_sleep_1"
+            "[JumpBack]time_sleep_1"
         ]
     },
     "not_full": {
         "pre_delay": 500,
         "recognition": "TemplateMatch",
-        "template": "Research2\\ensure_2.png",
+        "template": "Research2/ensure_2.png",
         "roi": [
             686,
             396,
@@ -519,12 +515,12 @@
         "next": [
             "auto",
             "fight_begin2",
-            "time_sleep"
+            "[JumpBack]time_sleep"
         ]
     },
     "auto": {
         "recognition": "TemplateMatch",
-        "template": "Research2\\auto.png",
+        "template": "Research2/auto.png",
         "roi": [
             1196,
             123,
@@ -539,7 +535,7 @@
     },
     "fight_begin2": {
         "recognition": "TemplateMatch",
-        "template": "Research2\\begin_fight.png",
+        "template": "Research2/begin_fight.png",
         "roi": [
             1012,
             621,
@@ -549,7 +545,7 @@
         "action": "Click",
         "next": [
             "ensure_4",
-            "time_sleep"
+            "[JumpBack]time_sleep"
         ]
     },
     "ensure_4": {
@@ -571,16 +567,14 @@
     },
     "empty": {},
     "time_sleep": {
-        "is_sub": true,
-        "post_delay": 2000
+        "post_delay": 10000
     },
     "time_sleep_1": {
-        "is_sub": true,
         "post_delay": 500
     },
     "choose_buff": {
         "recognition": "TemplateMatch",
-        "template": "Research2\\buff.png",
+        "template": "Research2/buff.png",
         "pre_wait_freezes": 300,
         "next": [
             "regular_buff",
@@ -660,7 +654,6 @@
         ]
     },
     "import_1": {
-        "is_sub": true,
         "recognition": "OCR",
         "expected": "导入",
         "roi": [
@@ -677,7 +670,7 @@
     },
     "immport_2": {
         "recognition": "TemplateMatch",
-        "template": "Research2\\import.png",
+        "template": "Research2/import.png",
         "action": "Click",
         "post_wait_freezes": 500,
         "next": [

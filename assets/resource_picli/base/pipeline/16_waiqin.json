@@ -1,0 +1,146 @@
+{
+    "waiqin": {
+        "next": [
+            "EnterTraining2",
+            "[JumpBack]tohome"
+        ]
+    },
+    "EnterTraining2": {
+        "recognition": "TemplateMatch",
+        "template": "Mainpage/training.png",
+        "action": "Click",
+        "post_delay": 3000,
+        "next": [
+            "Enterwaiqin"
+        ]
+    },
+    "Enterwaiqin": {
+        "recognition": "OCR",
+        "expected": "外勤",
+        "action": "Click",
+        "post_delay": 3000,
+        "next": [
+            "recieve_waiqin",
+            "chuqin",
+            "chuqined"
+        ]
+    },
+    "recieve_waiqin": {
+        "recognition": "OCR",
+        "expected": "一键领取",
+        "action": "Click",
+        "post_delay": 3000,
+        "next": [
+            "linqu"
+        ]
+    },
+    "linqu": {
+        "recognition": "OCR",
+        "expected": "领取",
+        "action": "Click",
+        "post_delay": 3000,
+        "next": [
+            "material1"
+        ]
+    },
+    "chuqin": {
+        "recognition": "OCR",
+        "expected": "统一外勤",
+        "action": "Click",
+        "post_delay": 3000,
+        "next": [
+            "comfirm"
+        ]
+    },
+    "chuqined": {
+        "recognition": "OCR",
+        "expected": "统一召回",
+        "action": "DoNothing",
+        "post_delay": 3000,
+        "next": [
+            "BackHome"
+        ]
+    },
+    "comfirm": {
+        "recognition": "OCR",
+        "expected": "确认",
+        "action": "Click",
+        "post_delay": 3000,
+        "next": [
+            "BackHome"
+        ]
+    },
+    "BackHome": {
+        "recognition": "TemplateMatch",
+        "template": "Startup/10.png",
+        "roi": [
+            0,
+            0,
+            295,
+            80
+        ],
+        "action": "Click",
+        "post_delay": 3000
+    },
+    "Back": {
+        "recognition": "TemplateMatch",
+        "template": "Company/return.png",
+        "roi": [
+            0,
+            0,
+            295,
+            80
+        ],
+        "action": "Click",
+        "post_delay": 3000
+    },
+    "gou": {
+        "recognition": "TemplateMatch",
+        "template": "Research2/ok.png",
+        "action": "Click",
+        "post_delay": 3000
+    },
+    "jiesuan": {
+        "recognition": "TemplateMatch",
+        "template": "activity/wanchen.png",
+        "action": "Click",
+        "post_delay": 3000
+    },
+    "retry": {
+        "recognition": "OCR",
+        "expected": "重试",
+        "action": "Click",
+        "post_delay": 3000
+    },
+    "tohome": {
+        "next": [
+            "[JumpBack]Back",
+            "[JumpBack]BackHome",
+            "[JumpBack]gou",
+            "[JumpBack]jiesuan",
+            "[JumpBack]retry",
+            "athome"
+        ]
+    },
+    "athome": {
+        "recognition": "And",
+        "all_of": [
+            {
+                "recognition": "OCR",
+                "expected": "游历"
+            },
+            {
+                "recognition": "OCR",
+                "expected": "商亭"
+            },
+            {
+                "recognition": "OCR",
+                "expected": "物资库"
+            },
+            {
+                "recognition": "OCR",
+                "expected": "任务"
+            }
+        ]
+    }
+}

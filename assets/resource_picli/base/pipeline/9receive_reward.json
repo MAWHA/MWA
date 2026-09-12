@@ -4,11 +4,9 @@
             "daily1",
             "weekly1",
             "travel1",
-            "mission1"
-        ],
-        "interrupt": [
-            "Exception-handling-remind",
-            "Exception-handling-nurturance-one"
+            "mission1",
+            "[JumpBack]Exception-handling-remind",
+            "[JumpBack]Exception-handling-nurturance-one"
         ]
     },
     "daily1": {
@@ -53,6 +51,7 @@
         "action": "Click",
         "post_delay": 3000,
         "next": [
+            "chuqin",
             "all1",
             "weekly1",
             "mission1",
@@ -141,15 +140,13 @@
     },
     "Quit1": {
         "recognition": "TemplateMatch",
-        "template": "receive_reward\\01.png",
+        "template": "receive_reward/01.png",
         "action": "Click",
         "post_delay": 5000,
         "next": [
-            "travel1"
-        ],
-        "interrupt": [
-            "Exception-handling-remind",
-            "Exception-handling-nurturance-one"
+            "travel1",
+            "[JumpBack]Exception-handling-remind",
+            "[JumpBack]Exception-handling-nurturance-one"
         ]
     }
 }

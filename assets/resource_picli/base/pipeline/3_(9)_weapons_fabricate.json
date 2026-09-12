@@ -268,13 +268,11 @@
     },
     "weapons-fabricate-quit-two-add": {
         "next": [
-            "weapons-fabricate-add-2"
-        ],
-        "interrupt": [
-            "weapons-fabricate-quit-Image-add",
-            "weapons-fabricate-determine-three-add",
-            "signed-contract-two-add",
-            "weapons-fabricate-quit-two-add"
+            "weapons-fabricate-add-2",
+            "[JumpBack]weapons-fabricate-quit-Image-add",
+            "[JumpBack]weapons-fabricate-determine-three-add",
+            "[JumpBack]signed-contract-two-add",
+            "[JumpBack]weapons-fabricate-quit-two-add"
         ]
     },
     "weapons-fabricate-add-1": {

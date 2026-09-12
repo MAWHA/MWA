@@ -3,11 +3,9 @@
         "next": [
             "entry_dispath_three",
             "dispath_back",
-            "dispath_convened"
-        ],
-        "interrupt": [
-            "Exception-handling-remind",
-            "Exception-handling-nurturance-one"
+            "dispath_convened",
+            "[JumpBack]Exception-handling-remind",
+            "[JumpBack]Exception-handling-nurturance-one"
         ]
     },
     "entry_dispath_three": {
@@ -20,11 +18,9 @@
             "dispatch_social_two",
             "dispatch_social_three",
             "dispatch_social_four",
-            "dispath_back"
-        ],
-        "interrupt": [
-            "Exception-handling-remind",
-            "Exception-handling-nurturance-one"
+            "dispath_back",
+            "[JumpBack]Exception-handling-remind",
+            "[JumpBack]Exception-handling-nurturance-one"
         ]
     },
     "dispatch_social_one": {

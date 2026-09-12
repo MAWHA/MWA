@@ -15,12 +15,12 @@
         "expected": "速通",
         "action": "Click",
         "target": [
-            1030,
-            660,
-            0,
-            0
+            1004,
+            645,
+            48,
+            24
         ],
-        "pre_delay": 2000,
+        "pre_delay": 5000,
         "post_delay": 3000,
         "next": [
             "Speedrun1x",
@@ -98,6 +98,7 @@
         "recognition": "TemplateMatch",
         "template": "Speedrun/12.png",
         "action": "Click",
+        "post_delay": 7000,
         "next": [
             "allin-goodwill",
             "allin-settlement"
@@ -150,7 +151,7 @@
             0,
             0
         ],
-        "pre_delay": 2000,
+        "pre_delay": 5000,
         "post_delay": 2000,
         "next": [
             "allin",
@@ -312,7 +313,18 @@
             0
         ],
         "next": [
-            "exit"
+            "complete",
+            "exit",
+            "home"
+        ]
+    },
+    "complete": {
+        "recognition": "TemplateMatch",
+        "template": "Collect/07.png",
+        "action": "Click",
+        "pre_wait_freezes": 1000,
+        "next": [
+            "home"
         ]
     },
     "exit": {
@@ -321,7 +333,8 @@
         "action": "Click",
         "pre_wait_freezes": 1000,
         "next": [
-            "home"
+            "home",
+            "tohome"
         ]
     },
     "home": {

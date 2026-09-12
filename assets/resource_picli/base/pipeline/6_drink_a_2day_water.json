@@ -13,11 +13,9 @@
         "next": [
             "max_water",
             "Swipe_drink",
-            "drink"
-        ],
-        "interrupt": [
-            "Exception-handling-remind",
-            "Exception-handling-nurturance-one"
+            "drink",
+            "[JumpBack]Exception-handling-remind",
+            "[JumpBack]Exception-handling-nurturance-one"
         ]
     },
     "Swipe_drink": {

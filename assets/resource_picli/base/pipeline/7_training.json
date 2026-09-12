@@ -2,11 +2,9 @@
     "kaishi": {
         "next": [
             "EnterTraining",
-            "StartTraining"
-        ],
-        "interrupt": [
-            "Exception-handling-remind",
-            "Exception-handling-nurturance-one"
+            "StartTraining",
+            "[JumpBack]Exception-handling-remind",
+            "[JumpBack]Exception-handling-nurturance-one"
         ]
     },
     "EnterTraining": {
@@ -15,11 +13,9 @@
         "action": "Click",
         "post_delay": 3000,
         "next": [
-            "StartTraining"
-        ],
-        "interrupt": [
-            "Exception-handling-remind",
-            "Exception-handling-nurturance-one"
+            "StartTraining",
+            "[JumpBack]Exception-handling-remind",
+            "[JumpBack]Exception-handling-nurturance-one"
         ]
     },
     "StartTraining": {
@@ -41,11 +37,9 @@
             "Caster",
             "Ranger",
             "LightMelee",
-            "Tactical"
-        ],
-        "interrupt": [
-            "Exception-handling-remind",
-            "Exception-handling-nurturance-one"
+            "Tactical",
+            "[JumpBack]Exception-handling-remind",
+            "[JumpBack]Exception-handling-nurturance-one"
         ]
     },
     "Cash": {

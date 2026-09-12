@@ -3,15 +3,13 @@
         "post_delay": 5000,
         "next": [
             "Collecting-operators",
-            "Collect-ReceiveOperators"
-        ],
-        "interrupt": [
-            "Exception-handling-convened",
-            "Exception-handling-quit",
-            "Exception-handling-home",
-            "Exception-handling-Network reconnection",
-            "Exception-handling-remind",
-            "Exception-handling-nurturance-one"
+            "Collect-ReceiveOperators",
+            "[JumpBack]Exception-handling-convened",
+            "[JumpBack]Exception-handling-quit",
+            "[JumpBack]Exception-handling-home",
+            "[JumpBack]Exception-handling-Network reconnection",
+            "[JumpBack]Exception-handling-remind",
+            "[JumpBack]Exception-handling-nurturance-one"
         ]
     },
     "Collecting-operators": {
@@ -22,15 +20,13 @@
         "next": [
             "Collect-ReceiveOperators",
             "Collect-ReceiveCollect",
-            "Collecting-operators"
-        ],
-        "interrupt": [
-            "Exception-handling-convened",
-            "Exception-handling-quit",
-            "Exception-handling-home",
-            "Exception-handling-Network reconnection",
-            "Exception-handling-remind",
-            "Exception-handling-nurturance-one"
+            "Collecting-operators",
+            "[JumpBack]Exception-handling-convened",
+            "[JumpBack]Exception-handling-quit",
+            "[JumpBack]Exception-handling-home",
+            "[JumpBack]Exception-handling-Network reconnection",
+            "[JumpBack]Exception-handling-remind",
+            "[JumpBack]Exception-handling-nurturance-one"
         ]
     },
     "Collect-ReceiveOperators": {
@@ -40,10 +36,8 @@
         "post_delay": 2000,
         "next": [
             "Collect-ReceiveCollect",
-            "Collect-ReceiveOperators"
-        ],
-        "interrupt": [
-            "Exception-handling-Network reconnection"
+            "Collect-ReceiveOperators",
+            "[JumpBack]Exception-handling-Network reconnection"
         ]
     },
     "Collect-ReceiveCollect": {
@@ -53,10 +47,8 @@
         "post_delay": 1000,
         "next": [
             "Collect-changan",
-            "Collect-quit2"
-        ],
-        "interrupt": [
-            "Exception-handling-Network reconnection"
+            "Collect-quit2",
+            "[JumpBack]Exception-handling-Network reconnection"
         ]
     },
     "Collect-changan": {
@@ -64,16 +56,16 @@
         "expected": "长按",
         "action": "Swipe",
         "begin": [
-            645,
-            635,
-            0,
-            0
+            628,
+            605,
+            35,
+            35
         ],
         "end": [
-            645,
-            635,
-            0,
-            0
+            628,
+            605,
+            35,
+            35
         ],
         "duration": 3000,
         "post_delay": 3000,
@@ -127,10 +119,10 @@
         "action": "Click",
         "post_delay": 2000,
         "target": [
-            645,
-            625,
-            0,
-            0
+            628,
+            605,
+            35,
+            35
         ],
         "next": [
             "Collect-get",
@@ -159,10 +151,10 @@
     "Collect-back": {
         "action": "Click",
         "target": [
-            330,
-            360,
-            0,
-            0
+            323,
+            357,
+            9,
+            9
         ],
         "next": [
             "Collect-Collecting2"
@@ -185,11 +177,9 @@
             "Collect-add-one",
             "Collect-add-two",
             "Collect-add-three",
-            "Collect-add-four"
-        ],
-        "interrupt": [
-            "Exception-handling-Network reconnection",
-            "Collect-Collecting2"
+            "Collect-add-four",
+            "[JumpBack]Exception-handling-Network reconnection",
+            "[JumpBack]Collect-Collecting2"
         ]
     },
     "Collect-full": {
@@ -214,10 +204,10 @@
         "template": "Collect/03.png",
         "action": "DoNothing",
         "target": [
-            770,
-            350,
-            0,
-            0
+            755,
+            335,
+            28,
+            28
         ],
         "next": [
             "Collect-gou",
@@ -231,10 +221,10 @@
         "action": "Click",
         "post_delay": 2000,
         "target": [
-            770,
-            350,
-            0,
-            0
+            755,
+            335,
+            28,
+            28
         ],
         "next": [
             "Collect-gou",
@@ -247,10 +237,10 @@
         "template": "Collect/03.png",
         "action": "Click",
         "target": [
-            770,
-            350,
-            0,
-            0
+            755,
+            335,
+            28,
+            28
         ],
         "next": [
             "Collect-jia4",
@@ -263,10 +253,10 @@
         "template": "Collect/03.png",
         "action": "Click",
         "target": [
-            770,
-            350,
-            0,
-            0
+            755,
+            335,
+            28,
+            28
         ],
         "next": [
             "Collect-jia3",
@@ -277,10 +267,10 @@
     "Collect-jia3": {
         "action": "Click",
         "target": [
-            770,
-            350,
-            0,
-            0
+            755,
+            335,
+            28,
+            28
         ],
         "next": [
             "Collect-jia4"
@@ -289,10 +279,10 @@
     "Collect-jia4": {
         "action": "Click",
         "target": [
-            770,
-            350,
-            0,
-            0
+            755,
+            335,
+            28,
+            28
         ],
         "next": [
             "Collect-gou"

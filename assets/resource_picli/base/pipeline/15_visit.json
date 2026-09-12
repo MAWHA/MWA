@@ -4,11 +4,9 @@
             "visit-contact",
             "visit-friends-all-one",
             "visit-friends-one",
-            "visit-quit-one"
-        ],
-        "interrupt": [
-            "Exception-handling-remind",
-            "Exception-handling-nurturance-one"
+            "visit-quit-one",
+            "[JumpBack]Exception-handling-remind",
+            "[JumpBack]Exception-handling-nurturance-one"
         ]
     },
     "visit-contact": {
@@ -78,7 +76,7 @@
     },
     "visit-Thumbs-up-one": {
         "recognition": "TemplateMatch",
-        "template": "visit\\01.png",
+        "template": "visit/01.png",
         "action": "Click",
         "post_delay": 2000,
         "roi": [
@@ -113,7 +111,7 @@
     },
     "visit-quit-one": {
         "recognition": "TemplateMatch",
-        "template": "Collect\\06.png",
+        "template": "Collect/06.png",
         "action": "Click",
         "post_delay": 7000,
         "next": [
@@ -173,7 +171,7 @@
     },
     "visit-Thumbs-up-two": {
         "recognition": "TemplateMatch",
-        "template": "visit\\01.png",
+        "template": "visit/01.png",
         "action": "Click",
         "post_delay": 2000,
         "roi": [
@@ -208,7 +206,7 @@
     },
     "visit-quit-two": {
         "recognition": "TemplateMatch",
-        "template": "Collect\\06.png",
+        "template": "Collect/06.png",
         "action": "Click",
         "post_delay": 7000,
         "next": [
@@ -268,7 +266,7 @@
     },
     "visit-Thumbs-up-three": {
         "recognition": "TemplateMatch",
-        "template": "visit\\01.png",
+        "template": "visit/01.png",
         "action": "Click",
         "post_delay": 2000,
         "roi": [
@@ -303,7 +301,7 @@
     },
     "visit-quit-three": {
         "recognition": "TemplateMatch",
-        "template": "Collect\\06.png",
+        "template": "Collect/06.png",
         "action": "Click",
         "post_delay": 7000,
         "next": [
@@ -361,7 +359,7 @@
     },
     "visit-Thumbs-up-four": {
         "recognition": "TemplateMatch",
-        "template": "visit\\01.png",
+        "template": "visit/01.png",
         "action": "Click",
         "post_delay": 2000,
         "roi": [
@@ -396,7 +394,7 @@
     },
     "visit-quit-four": {
         "recognition": "TemplateMatch",
-        "template": "Collect\\06.png",
+        "template": "Collect/06.png",
         "action": "Click",
         "post_delay": 7000,
         "next": [
@@ -405,7 +403,7 @@
     },
     "visit-quit": {
         "recognition": "TemplateMatch",
-        "template": "Collect\\06.png",
+        "template": "Collect/06.png",
         "action": "Click",
         "post_delay": 2000
     }

@@ -3,11 +3,9 @@
         "next": [
             "entry_dispath_eight",
             "blueprint-tearoom",
-            "blueprint-one"
-        ],
-        "interrupt": [
-            "Exception-handling-remind",
-            "Exception-handling-nurturance-one"
+            "blueprint-one",
+            "[JumpBack]Exception-handling-remind",
+            "[JumpBack]Exception-handling-nurturance-one"
         ]
     },
     "entry_dispath_eight": {
@@ -17,11 +15,9 @@
         "post_delay": 7000,
         "next": [
             "blueprint-tearoom",
-            "blueprint-one"
-        ],
-        "interrupt": [
-            "Exception-handling-remind",
-            "Exception-handling-nurturance-one"
+            "blueprint-one",
+            "[JumpBack]Exception-handling-remind",
+            "[JumpBack]Exception-handling-nurturance-one"
         ]
     },
     "blueprint-tearoom": {

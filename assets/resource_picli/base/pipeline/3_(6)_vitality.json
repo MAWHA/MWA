@@ -4,11 +4,9 @@
             "entry_dispath_six",
             "vitality_one",
             "vitality_back",
-            "vitality-convened"
-        ],
-        "interrupt": [
-            "Exception-handling-remind",
-            "Exception-handling-nurturance-one"
+            "vitality-convened",
+            "[JumpBack]Exception-handling-remind",
+            "[JumpBack]Exception-handling-nurturance-one"
         ]
     },
     "entry_dispath_six": {
@@ -18,11 +16,9 @@
         "post_delay": 7000,
         "next": [
             "vitality_one",
-            "vitality_back"
-        ],
-        "interrupt": [
-            "Exception-handling-remind",
-            "Exception-handling-nurturance-one"
+            "vitality_back",
+            "[JumpBack]Exception-handling-remind",
+            "[JumpBack]Exception-handling-nurturance-one"
         ]
     },
     "vitality_one": {

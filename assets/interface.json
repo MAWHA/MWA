@@ -90,6 +90,22 @@
             "entry": "Mail"
         },
         {
+            "name": "外勤",
+            "entry": "waiqin"
+        },
+        {
+            "name": "行会",
+            "entry": "xinghui"
+        },        
+        {
+            "name": "活动打关",
+            "entry": "activity_fit"
+        },
+        {
+            "name": "每周研学",
+            "entry": "weekly_to_do"
+        },
+        {
             "name": "博物研学",
             "entry": "museum_Research",
             "option": [
@@ -424,6 +440,17 @@
         "社教模拟仪": {
             "cases": [
                 {
+                    "name": "不领取",
+                    "pipeline_override": {
+                        "entry_dispath_three": {
+                            "next": [
+                                "dispath_back",
+                                "dispath_convened"
+                            ]
+                        }
+                    }
+                },
+                {
                     "name": "初级社会指南",
                     "pipeline_override": {
                         "entry_dispath_three": {
@@ -454,22 +481,22 @@
                             "next": "dispatch_social_four"
                         }
                     }
-                },
-                {
-                    "name": "不领取",
-                    "pipeline_override": {
-                        "entry_dispath_three": {
-                            "next": [
-                                "dispath_back",
-                                "dispath_convened"
-                            ]
-                        }
-                    }
                 }
             ]
         },
         "制造物品": {
             "cases": [
+                {
+                    "name": "不制造",
+                    "pipeline_override": {
+                        "entry_dispath_four": {
+                            "next": [
+                                "fabricate_back",
+                                "fabricate_convened"
+                            ]
+                        }
+                    }
+                },
                 {
                     "name": "蓝色装备",
                     "pipeline_override": {
@@ -549,30 +576,11 @@
                             "next": "fabricate_all_ten"
                         }
                     }
-                },
-                {
-                    "name": "不制造",
-                    "pipeline_override": {
-                        "entry_dispath_four": {
-                            "next": [
-                                "fabricate_back",
-                                "fabricate_convened"
-                            ]
-                        }
-                    }
                 }
             ]
         },
         "是否喝茶": {
             "cases": [
-                {
-                    "name": "喝茶",
-                    "pipeline_override": {
-                        "tea": {
-                            "next": "entry_dispath_five"
-                        }
-                    }
-                },
                 {
                     "name": "不喝茶",
                     "pipeline_override": {
@@ -583,19 +591,19 @@
                             ]
                         }
                     }
+                },
+                {
+                    "name": "喝茶",
+                    "pipeline_override": {
+                        "tea": {
+                            "next": "entry_dispath_five"
+                        }
+                    }
                 }
             ]
         },
         "是否领取活力值": {
             "cases": [
-                {
-                    "name": "领取",
-                    "pipeline_override": {
-                        "vitality": {
-                            "next": "entry_dispath_six"
-                        }
-                    }
-                },
                 {
                     "name": "不领取",
                     "pipeline_override": {
@@ -604,6 +612,14 @@
                                 "vitality_back",
                                 "vitality-convened"
                             ]
+                        }
+                    }
+                },
+                {
+                    "name": "领取",
+                    "pipeline_override": {
+                        "vitality": {
+                            "next": "entry_dispath_six"
                         }
                     }
                 }
@@ -712,7 +728,6 @@
                         "gold_research": {
                             "next": [
                                 "choose_boss",
-                                "sub_choose_boss",
                                 "action_1"
                             ]
                         }
@@ -751,6 +766,14 @@
         "征集几个": {
             "cases": [
                 {
+                    "name": "征集4个",
+                    "pipeline_override": {
+                        "Collect-add-all": {
+                            "next": "Collect-add-four"
+                        }
+                    }
+                },
+                {
                     "name": "征集1个",
                     "pipeline_override": {
                         "Collect-add-all": {
@@ -771,14 +794,6 @@
                     "pipeline_override": {
                         "Collect-add-all": {
                             "next": "Collect-add-three"
-                        }
-                    }
-                },
-                {
-                    "name": "征集4个",
-                    "pipeline_override": {
-                        "Collect-add-all": {
-                            "next": "Collect-add-four"
                         }
                     }
                 }
